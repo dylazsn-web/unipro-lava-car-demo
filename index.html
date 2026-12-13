@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>UniPro Lava Car · Lavado sin contacto en Antofagasta</title>
+  <meta name="description" content="Lavado sin contacto, detailing y protección cerámica Ceramic Pro en Montegrande 375, Antofagasta. Elija el servicio y pida su hora por WhatsApp.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="UniPro Lava Car · pida su hora por WhatsApp">
+  <meta property="og:description" content="Lavado sin contacto, detailing y Ceramic Pro en Antofagasta.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:url" content="https://dylazsn-web.github.io/unipro-lava-car-demo/">
+  <meta property="og:image" content="https://dylazsn-web.github.io/unipro-lava-car-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="UniPro Lava Car: lavado sin contacto en Antofagasta, hora por WhatsApp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fuentes/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="config.js"></script>
+  <script>
+    // color de acento y modo ejemplo antes de pintar, para que no parpadee
+    (function () {
+      var t = window.TALLER || {}, c = t.colores || {}, r = document.documentElement;
+      if (c.acento) r.style.setProperty('--accent', c.acento);
+      if (t.modoEjemplo) r.classList.add('is-ejemplo');
+      r.classList.add('js');
+    })();
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#cotizar">Ir a pedir hora</a>
+
+  <p class="ribbon mono" data-ejemplo>Demo con datos de ejemplo<span class="ribbon__more"> · lo marcado entre [corchetes] se completa con los datos del taller</span></p>
+
+  <header class="nav">
+    <a class="marca" href="#inicio" aria-label="UniPro Lava Car, inicio">
+      <img class="marca__logo" src="img/logo-256.png" srcset="img/logo-256.png 1x, img/logo-512.webp 2x" width="56" height="56" alt="" aria-hidden="true">
+      <span class="wordmark"><b data-taller="nombre">UniPro</b><small data-taller="bajada">Lava Car</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#cotizar">Pedir hora</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <p class="status micro" data-status><span class="status__dot" aria-hidden="true"></span><span data-status-text>Horario</span></p>
+    <a class="btn btn--sm nav__cta" href="#cotizar">Pedir hora</a>
+  </header>
+
+  <main id="inicio">
+    <!-- ============ INICIO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hex hex--hero" data-hex aria-hidden="true"></div>
+      <div class="hero__in">
+        <p class="eyebrow micro"><span class="dot"></span><span>Cuidado automotriz premium</span><span class="dim">·</span><span data-taller="ciudad">Antofagasta</span></p>
+        <h1 class="display hero__title" id="hero-title" data-titulo>Lavado sin<br>contacto en<br>Antofagasta</h1>
+        <p class="hero__lead" data-taller="subtitulo">Lavado sin contacto, detailing y protección cerámica Ceramic Pro, con espacio para esperar su auto. Elija el servicio y pida su hora por WhatsApp.</p>
+        <ul class="chips" data-render="destacados" aria-label="Servicios principales"></ul>
+        <div class="hero__ctas">
+          <a class="btn btn--wa" href="https://wa.me/" data-wa-plain>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span>Escribir por WhatsApp</span>
+          </a>
+          <a class="btn btn--line" href="#cotizar">Pedir hora</a>
+        </div>
+      </div>
+
+      <!-- foto real de un trabajo (no publica precios: no hay tacómetro) -->
+      <figure class="heroimg">
+        <img src="fotos/bahia-neon.jpg" alt="Bahía de lavado sin contacto de UniPro Lava Car" width="1400" height="788" fetchpriority="high" style="object-position: 62% 50%">
+        <figcaption class="heroimg__cap"><span class="micro">Lavado sin contacto</span><b>Sin rodillos sobre su pintura</b><span class="micro">Montegrande 375, Antofagasta</span></figcaption>
+      </figure>
+
+      <dl class="facts">
+        <div><dt class="micro dim">Hoy</dt><dd data-hoy>Horario de atención</dd></div>
+        <div><dt class="micro dim">Dónde</dt><dd data-taller="direccion" data-falta="[dirección]">[dirección]</dd></div>
+        <div><dt class="micro dim">Google</dt><dd data-nota>[nota]</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="band" id="servicios" aria-labelledby="svc-title">
+      <div class="sline"><span class="sline__name micro"><span class="dot"></span>Servicios</span><span class="mono micro dim">01 / 05</span></div>
+      <div class="band__head">
+        <h2 class="display h2" id="svc-title">Lavado, detailing y Ceramic Pro</h2>
+        <p class="lead">Lavado sin contacto, detailing y protección cerámica en Montegrande 375. Tiene un espacio con cafetería para esperar su auto.</p>
+      </div>
+      <ol class="svcs" data-render="servicios-lista"></ol>
+    </section>
+
+    <!-- ============ TRABAJOS ============ -->
+    <section class="band" id="trabajos" aria-labelledby="works-title">
+      <div class="sline"><span class="sline__name micro"><span class="dot"></span>Trabajos</span><span class="mono micro dim">02 / 05</span></div>
+      <div class="band__head">
+        <h2 class="display h2" id="works-title">El local y los autos</h2>
+        <p class="lead">Fotos del local y de los trabajos de UniPro. <a class="link" href="#" data-taller-link="instagram">Ver más</a></p>
+      </div>
+      <ul class="works" data-render="fotos" aria-label="Fotos de trabajos"></ul>
+      <div class="works__rail" aria-hidden="true"><span class="mono micro" data-works-count>1 / 6</span><span class="works__bar"><span></span></span><span class="micro dim">Deslice</span></div>
+    </section>
+
+    <!-- ============ COTIZADOR ============ -->
+    <section class="band quote" id="cotizar" aria-labelledby="quote-title" data-watch>
+      <div class="sline"><span class="sline__name micro"><span class="dot"></span>Pedir hora</span><span class="mono micro dim">03 / 05</span></div>
+      <div class="band__head">
+        <h2 class="display h2" id="quote-title">Pida su hora</h2>
+        <p class="lead">Elija el servicio y el día que prefiere. Envíe el mensaje por WhatsApp para consultar disponibilidad.</p>
+      </div>
+
+      <div class="nojs">
+        <p>Para usar el formulario necesita JavaScript activado. Igual puede escribirnos por WhatsApp.</p>
+        <a class="btn btn--wa" href="https://wa.me/" data-wa-plain>Escribir por WhatsApp</a>
+      </div>
+
+      <div class="quote__grid">
+        <div class="quote__main">
+          <div class="progress" aria-live="polite">
+            <span class="mono micro" id="progress-text">Paso 1 de 5</span>
+            <span class="progress__bar" aria-hidden="true"><span></span></span>
+          </div>
+
+          <form id="quote-form" novalidate>
+            <fieldset class="step" data-step="servicio" aria-describedby="err-servicio">
+              <legend tabindex="-1">¿Qué necesita su auto?</legend>
+              <p class="step__hint">Puede elegir más de uno.</p>
+              <div class="opts opts--svc" data-render="servicios"></div>
+              <p class="step__error" id="err-servicio" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="step" data-step="tamano" aria-describedby="err-tamano" hidden>
+              <legend tabindex="-1">¿De qué tamaño es?</legend>
+              <p class="step__hint">Así le damos una hora con el tiempo justo.</p>
+              <div class="opts opts--2" data-render="tamanos"></div>
+              <p class="step__error" id="err-tamano" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="step" data-step="pintura" aria-describedby="err-pintura" hidden>
+              <legend tabindex="-1">¿Cómo está la pintura?</legend>
+              <p class="step__hint">Mírela al sol. Si la raya se siente con la uña, es marcada.</p>
+              <div class="opts" data-render="pinturas"></div>
+              <p class="step__error" id="err-pintura" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="step" data-step="fecha" aria-describedby="err-fecha" hidden>
+              <legend tabindex="-1">¿Qué día le acomoda?</legend>
+              <div class="days" data-render="dias" role="group" aria-label="Día"></div>
+              <p class="subhead micro dim" id="bloque-label">Bloque</p>
+              <div class="opts opts--2" data-render="bloques" role="group" aria-labelledby="bloque-label"></div>
+              <p class="step__error" id="err-fecha" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset class="step" data-step="datos" aria-describedby="err-datos" hidden>
+              <legend tabindex="-1">¿A nombre de quién?</legend>
+              <div class="field">
+                <label for="f-nombre">Su nombre</label>
+                <input id="f-nombre" name="nombre" type="text" autocomplete="given-name" required>
+              </div>
+              <div class="field">
+                <label for="f-modelo">Marca, modelo y año del auto</label>
+                <input id="f-modelo" name="modelo" type="text" autocomplete="off" placeholder="Ej. Mazda CX-30 2022" required>
+              </div>
+              <p class="step__error" id="err-datos" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="step" data-step="resumen" hidden>
+              <h3 class="step__title" tabindex="-1">Así nos llega su mensaje</h3>
+              <div class="wa">
+                <p class="wa__to micro dim">Para: <span data-taller="marca">UniPro Lava Car</span></p>
+                <pre class="wa__bubble" id="wa-preview"></pre>
+              </div>
+              <a class="btn btn--wa wa__send" id="wa-send" href="https://wa.me/" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+                <span>Pedir hora por WhatsApp</span>
+              </a>
+              <p class="wa__note">Se abre WhatsApp con su mensaje listo. Revíselo y toque Enviar.</p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="quote__aside" aria-label="Su solicitud">
+          <div class="total">
+            <div class="total__fig">
+              <span class="micro dim">Su solicitud</span>
+              <p class="total__value total__value--txt">Solicitud de hora</p>
+              <output class="sr" id="total" form="quote-form"></output>
+            </div>
+            <div class="quote__nav">
+              <button class="btn btn--line" type="button" id="btn-back" hidden>Volver</button>
+              <button class="btn" type="button" id="btn-next">Siguiente</button>
+            </div>
+          </div>
+          <ul class="total__lines" id="total-lines"></ul>
+          <p class="total__note">Atendemos de lunes a viernes de 7:30 a 18:00 y sábado de 9:00 a 18:00. Domingo cerrado.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ RESEÑAS ============ -->
+    <section class="band" id="resenas" aria-labelledby="rev-title">
+      <div class="sline"><span class="sline__name micro"><span class="dot"></span>Reseñas de Google</span><span class="mono micro dim">04 / 05</span></div>
+      <div class="band__head band__head--row">
+        <h2 class="display h2" id="rev-title">Lo dicen los clientes</h2>
+        <div class="rating">
+          <span class="rating__num mono" data-nota-num>[nota]</span>
+          <span class="rating__meta"><span class="stars" data-stars aria-hidden="true"></span><span class="micro dim" data-total>[total] reseñas en Google</span></span>
+        </div>
+      </div>
+      <ul class="reviews" data-render="resenas"></ul>
+      <p class="band__more"><a class="link" href="#" data-taller-link="google">Ver todas en Google</a></p>
+    </section>
+
+    <!-- ============ HORARIO Y UBICACIÓN ============ -->
+    <section class="band" id="ubicacion" aria-labelledby="loc-title">
+      <div class="sline"><span class="sline__name micro"><span class="dot"></span>Horario y ubicación</span><span class="mono micro dim">05 / 05</span></div>
+      <div class="loc">
+        <div class="loc__main">
+          <h2 class="display h2" id="loc-title">Dónde estamos</h2>
+          <p class="loc__addr"><span data-taller="direccion" data-falta="[dirección]">[dirección]</span><br><span class="dim" data-taller="ciudad">Antofagasta</span></p>
+          <p class="status status--big micro" data-status><span class="status__dot" aria-hidden="true"></span><span data-status-text>Horario</span></p>
+          <div class="loc__ctas">
+            <a class="btn" href="#" data-taller-link="mapa">Cómo llegar</a>
+            <a class="btn btn--line" href="https://wa.me/" data-wa-plain>Escribir por WhatsApp</a>
+          </div>
+        </div>
+        <table class="hours">
+          <caption class="sr">Horario de atención</caption>
+          <tbody data-render="horario"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ CIERRE ============ -->
+    <section class="close" aria-labelledby="close-title" data-watch>
+      <div class="hex hex--close" data-hex aria-hidden="true"></div>
+      <div class="close__in">
+        <p class="eyebrow micro"><span class="dot"></span><span>Respuesta por WhatsApp</span></p>
+        <h2 class="display close__title" id="close-title">¿Agendamos<br>su hora?</h2>
+        <p class="lead">Cuéntenos qué necesita, con la marca, el modelo y el año de su auto, y le respondemos por WhatsApp.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--wa" href="https://wa.me/" data-wa-plain>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span>Escribir por WhatsApp</span>
+          </a>
+          <a class="btn btn--line" href="#cotizar">Pedir hora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="wordmark wordmark--sm"><b data-taller="nombre">UniPro</b><small data-taller="bajada">Lava Car</small></span>
+    <ul class="foot__links">
+      <li><a href="#" data-taller-link="instagram">Instagram</a></li>
+      <li><a href="#" data-taller-link="google">Google</a></li>
+      <li><a href="#" data-taller-link="mapa">Mapa</a></li>
+    </ul>
+    <p class="micro dim">© <span data-year>2026</span> <span data-taller="marca">UniPro Lava Car</span> · <span data-taller="ciudad">Antofagasta</span></p>
+  </footer>
+
+  <a class="fab" href="https://wa.me/" data-wa-plain data-fab aria-label="Escribir por WhatsApp">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <dialog class="lb" data-lb aria-label="Fotos de trabajos" tabindex="-1">
+    <div class="lb__top">
+      <span class="mono lb__count" data-lb-count>1 / 6</span>
+      <button class="lb__btn" type="button" data-lb-close aria-label="Cerrar">
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4 4 14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+    <div class="lb__stage" data-lb-stage><img class="lb__img" data-lb-img alt=""></div>
+    <div class="lb__bot">
+      <p class="lb__cap" data-lb-cap></p>
+      <div class="lb__nav">
+        <button class="lb__btn" type="button" data-lb-prev aria-label="Foto anterior"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3 5 9l6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <button class="lb__btn" type="button" data-lb-next aria-label="Foto siguiente"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="m7 3 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-star" viewBox="0 0 16 16"><path fill="currentColor" d="M8 1.2l2.03 4.3 4.7.6-3.45 3.25.88 4.65L8 11.72 3.84 14l.88-4.65L1.27 6.1l4.7-.6Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.14.17-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.06 0 1.22.88 2.39 1 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></symbol>
+  </svg>
+</body>
+</html>
